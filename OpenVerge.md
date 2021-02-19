@@ -1,3 +1,5 @@
+[Sponsor Me](https://github.com/sponsors/ExSysAdmin)
+
 ### Welcome to the OpenVerge wiki!
 
 * This is just a brief visual of the application. It is not yet complete or in a beta phase.
