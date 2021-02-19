@@ -1,1 +1,1 @@
-Welcome to the OpenImport wiki!
+Welcome to the OpenVerge wiki!
