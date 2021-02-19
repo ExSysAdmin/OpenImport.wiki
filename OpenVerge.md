@@ -1,4 +1,4 @@
-[Sponsor Me](https://github.com/sponsors/ExSysAdmin)
+[Become a Sponsor](https://github.com/sponsors/ExSysAdmin)
 
 ### Welcome to the OpenVerge wiki!
 
